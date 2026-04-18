@@ -1,0 +1,89 @@
+/* Базові налаштування */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: #000;
+    color: white;
+    font-family: "Georgia", serif;
+    text-align: center;
+}
+
+nav { background: #111; padding: 20px; border-bottom: 2px solid #8b0000; margin-bottom: 30px; }
+nav a { color: #8b0000; text-decoration: none; margin: 0 15px; font-weight: bold; }
+h1 { color: #8b0000; text-transform: uppercase; margin: 20px 0; }
+
+/* --- АНІМАЦІЯ СМУЖОК --- */
+@keyframes fillUp {
+  0% { width: 0%; }
+}
+
+.skill-bar { background: #333; height: 20px; border-radius: 10px; margin: 10px 0 20px; }
+.fill { height: 100%; border-radius: 10px; }
+
+.creative {
+  width: 80%;
+  background: orange;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+
+.logic {
+  width: 70%;
+  background: green;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+
+/* --- ГАЛЕРЕЯ ТА ЕФЕКТИ ХОВЕРУ --- */
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    border: 1px solid #8b0000;
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 0.5rem;
+    /* Плавне збільшення всієї картки */
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.05); /* Збільшення на 5% */
+}
+
+.card img { width: 100%; height: auto; border-radius: 5px; }
+
+h2 {
+    color: #8b0000;
+    /* Плавна зміна кольору */
+    transition: color 0.3s ease-in-out;
+}
+
+h2:hover {
+    color: red; /* Стає яскраво-червоним */
+    cursor: pointer;
+}
+
+.about { border: 1px solid #8b0000; padding: 20px; width: 70%; margin: 0 auto; }
+/* Стиль для нової кнопки */
+#mybtn {
+    padding: 10px 25px;
+    background-color: #8b0000;
+    color: white;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: serif;
+    transition: 0.3s;
+}
+
+#mybtn:hover {
+    background-color: #ff0000;
+    transform: scale(1.1);
+}
